@@ -1,0 +1,35 @@
+# Sitemap bauen (28.11.2026, Reichweite): Nach jedem Hochladen wird sitemap.xml aus allen öffentlichen Seiten neu
+# geschrieben (ohne noindex-Seiten) und hochgeladen. Danach meldet „IndexNow melden“ die Seiten an Bing & Co.
+name: Sitemap bauen
+
+on:
+  push:
+    branches: [main]
+    paths: ["**.html"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sitemap-bauen
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Sitemap schreiben
+        run: python .github/indexnow/sitemap_bauen.py --host "$(tr -d ' \r\n' < CNAME)"
+      - name: Hochladen, falls geändert
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+          git commit -m "Sitemap automatisch neu gebaut"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
