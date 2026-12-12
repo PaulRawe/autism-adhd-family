@@ -1,33 +1,39 @@
-# robots.txt für autismfamilyguide.com
-# Letzte Aktualisierung: Januar 2025
-
-# Alle Bots erlauben
+# robots.txt for autismfamilyguide.com – 2026-12-12
+# Search engines and AI search (Gemini, ChatGPT, Perplexity, Claude …) are explicitly welcome.
 User-agent: *
 Allow: /
 
-# Sitemap angeben
-Sitemap: https://autismfamilyguide.com/sitemap.xml
-
-# Optional: Crawl-Verzögerung für höfliche Bots
-# User-agent: *
-# Crawl-delay: 1
-
-# Bestimmte Verzeichnisse ausschließen (falls vorhanden)
-# Disallow: /admin/
-# Disallow: /private/
-# Disallow: /temp/
-
-# Spezifische Dateien ausschließen (falls nötig)
-# Disallow: /*.pdf$
-# Disallow: /downloads/
-
-# Google-spezifische Einstellungen
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
 Allow: /
 
-# Bing-spezifisch
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Bingbot
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://autismfamilyguide.com/sitemap.xml

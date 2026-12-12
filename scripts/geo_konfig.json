@@ -1,0 +1,10 @@
+{"adresse": "https://autismfamilyguide.com", "name": "Autism & ADHD – Real Family Experience", "sprache": "en",
+ "beschreibung": "Real-world experience from a family with a child with autism and ADHD: routines, meltdowns, school, sleep, siblings and support for parents – no theory, lived practice.",
+ "ueber_uns": "/about-us.html",
+ "autoren": [{"id": "paul", "name": "Paul", "beruf": "ICU nurse (critical care and anesthesia), father of a child with autism and ADHD"},
+             {"id": "elisabeth", "name": "Elisabeth", "beruf": "Elementary school teacher, mother of a child with autism and ADHD"}],
+ "themen": ["Autism in family life", "ADHD in children", "Meltdowns", "Routines and structure", "Autism at school", "Siblings of autistic children"],
+ "zielgruppe": "Parents of children with autism or ADHD",
+ "alle_seiten": "All pages (generated automatically, as of",
+ "gruppen": {"daily": "Daily life with autism and ADHD", "school": "School", "parents": "For parents", "social": "Social life and family",
+             "hobbies": "Hobbies and free time", "daily-help-finder": "Daily help finder", "": "More pages"}}
